@@ -80,6 +80,8 @@ SELECT
 FROM user_metrics
 ORDER BY pace_ratio DESC;
 4. Query Output (Simulated Results)Assuming the query is run on the 25th day of a 30-day month (83.3% of the month elapsed).| user_id | monthly_budget | current_spend | budget_used_pct | pace_ratio | traffic_light | user_tier | risk_action |
+
+
 | 102 | 3000 | 2800 | 93.3% | 1.12 | 🟠 Orange | Tier 1 (Newbie) | 🔒 No Credit Actions |
 | 103 | 8000 | 7500 | 93.7% | 1.12 | 🟠 Orange | Tier 3 (Trusted) | ⚠️ Grace Period: Freeze Auto-Increase |
 | 101 | 5000 | 2000 | 40.0% | 0.48 | 🟢 Green | Tier 3 (Trusted) | ✅ Eligible for Auto-Increase |
